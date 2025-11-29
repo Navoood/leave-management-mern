@@ -1,0 +1,9 @@
+ID: 692a9f99175732ff04805102 | Type: sickLeave | Status: approved | Comment: 
+ID: 692a9f99175732ff04805104 | Type: casualLeave | Status: rejected | Comment: Not feasible on those dates
+ID: 692a9f99175732ff04805106 | Type: vacation | Status: approved | Comment: 
+ID: 692a9fa6175732ff04805110 | Type: sickLeave | Status: rejected | Comment: Not feasible on those dates
+ID: 692a9fa6175732ff04805112 | Type: casualLeave | Status: approved | Comment: 
+ID: 692a9fa6175732ff04805114 | Type: vacation | Status: rejected | Comment: Not feasible on those dates
+ID: 692a9fbb175732ff0480511e | Type: sickLeave | Status: pending | Comment: 
+ID: 692a9fbb175732ff04805120 | Type: casualLeave | Status: pending | Comment: 
+ID: 692a9fbb175732ff04805122 | Type: vacation | Status: pending | Comment: 
